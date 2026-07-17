@@ -2,7 +2,16 @@
     "success": true,
     "screen": "home",
     "sections": [
-        
+        {
+            "id": "section-1",
+            "type": "ad1",
+            "visible": true,
+            "data": {
+                "title": "Flat 50% OFF",
+                "image": "https://www.brafton.com/wp-content/uploads/2024/04/types-of-banner-hero.png",
+                "cta": "Shop Now"
+            }
+        },
         {
             "id": "section-2",
             "type": "posts",
@@ -37,16 +46,7 @@
             "data": {
                 "title": "Recommended Reels"
             }
-        },
-        {
-            "id": "section-1",
-            "type": "ad1",
-            "visible": true,
-            "data": {
-                "title": "Flat 50% OFF",
-                "image": "https://www.brafton.com/wp-content/uploads/2024/04/types-of-banner-hero.png",
-                "cta": "Shop Now"
-            }
         }
+        
     ]
 }
