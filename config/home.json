@@ -1,0 +1,52 @@
+{
+    "success": true,
+    "screen": "home",
+    "sections": [
+        
+        {
+            "id": "section-1",
+            "type": "ad1",
+            "visible": true,
+            "data": {
+                "title": "Flat 50% OFF",
+                "image": "https://www.brafton.com/wp-content/uploads/2024/04/types-of-banner-hero.png",
+                "cta": "Shop Now"
+            }
+        },
+        {
+            "id": "section-2",
+            "type": "posts",
+            "visible": true,
+            "data": {
+                "title": "Latest Posts",
+                "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ11-RajKmwf7odoa-3ov-45k4nKoGj7VlJJsvhnKNMa8zJ0yle"
+            }
+        },
+        {
+            "id": "section-3",
+            "type": "videos",
+            "visible": true,
+            "data": {
+                "title": "Trending Videos"
+            }
+        },
+        {
+            "id": "section-4",
+            "type": "ad2",
+            "visible": true,
+            "data": {
+                "title": "Summer Sale",
+                "image": "https://d91ztqmtx7u1k.cloudfront.net/assets/images/slider_banner/seller-banner-desktop1.jpg",
+                "cta": "Explore"
+            }
+        },
+        {
+            "id": "section-5",
+            "type": "reels",
+            "visible": true,
+            "data": {
+                "title": "Recommended Reels"
+            }
+        }
+    ]
+}
