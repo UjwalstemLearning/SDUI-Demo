@@ -2,17 +2,6 @@
     "success": true,
     "screen": "home",
     "sections": [
-
-        {
-            "id": "section-2",
-            "type": "posts",
-            "visible": true,
-            "data": {
-                "title": "Latest Posts",
-                "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ11-RajKmwf7odoa-3ov-45k4nKoGj7VlJJsvhnKNMa8zJ0yle"
-            }
-        },
-        
         {
             "id": "section-1",
             "type": "ad1",
@@ -23,7 +12,15 @@
                 "cta": "Shop Now"
             }
         },
-        
+        {
+            "id": "section-2",
+            "type": "posts",
+            "visible": true,
+            "data": {
+                "title": "Latest Posts",
+                "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ11-RajKmwf7odoa-3ov-45k4nKoGj7VlJJsvhnKNMa8zJ0yle"
+            }
+        },
         {
             "id": "section-3",
             "type": "videos",
